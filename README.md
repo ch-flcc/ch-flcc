@@ -24,10 +24,25 @@ Todos mis proyectos son laboratorios reproducibles y documentados: arquitectura,
 
 ---
 
+## ⭐ Proyecto principal
+
+### [🛡️ CENTINELA — SIEM + SOAR con Wazuh, Shuffle y Cloudflare](https://github.com/ch-flcc/centinela-siem-soar)
+
+Defensa en capas para una plataforma web de gestión interna. **Cloudflare** frena lo masivo en el borde, **Wazuh** detecta lo que lo atraviesa (fuerza bruta lenta, login con credenciales robadas, enumeración, FIM, CVE) y **Shuffle** responde solo: bloquea la IP en Cloudflare por API y avisa por Telegram.
+
+- 12 reglas propias de Wazuh mapeadas a MITRE ATT&CK · workflow SOAR con lista de excepciones · tablero del SOC
+- Contención en **segundos**; el proceso por incidente baja de **118 a ~40 min (−66 %)**
+- Paneles del SOC sin exposición a internet: HTTPS interno con Let's Encrypt y Cloudflare Access para demos
+
+`Wazuh 4.14` · `Shuffle` · `Cloudflare Tunnel / WAF / Turnstile` · `Docker` · `nginx` · `Debian 13`
+
+---
+
 ## 🔵 Blue Team — Defensa
 
 | Proyecto | Qué demuestra | Stack |
 |---|---|---|
+| **[🛡️ CENTINELA SIEM + SOAR](https://github.com/ch-flcc/centinela-siem-soar)** | Detección y respuesta automática: Wazuh + Shuffle + Cloudflare, con reglas propias, FIM, CVE y bloqueo por API | Wazuh · Shuffle · Cloudflare · Docker |
 | **[🔐 Splunk SIEM](https://github.com/ch-flcc/splunk-siem-project)** | Ingesta de logs Linux, 6 detecciones SPL mapeadas a **MITRE ATT&CK**, dashboard en tiempo real y alerta de fuerza bruta SSH por correo, con mini playbook de respuesta | Splunk · SPL · Linux · SNMP |
 | **[🛡️ FortiGate Hub-and-Spoke](https://github.com/ch-flcc/FORTIGATE-UTM)** | Perímetro centralizado para 3 sedes: NAT, **UTM** (AV, Web Filter, App Control), **VPN SSL** con split tunneling y configuración CLI completa | FortiOS 7 · GNS3 · NGFW |
 
@@ -48,6 +63,8 @@ Todos mis proyectos son laboratorios reproducibles y documentados: arquitectura,
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Wazuh](https://img.shields.io/badge/Wazuh-3BB0E0?style=flat-square)
+![Shuffle](https://img.shields.io/badge/Shuffle%20SOAR-FF6A00?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 **Ofensiva / Pentesting**
 
@@ -72,7 +89,7 @@ Todos mis proyectos son laboratorios reproducibles y documentados: arquitectura,
 ## 🎯 Enfoque actual
 
 - 🔵 Ingeniería de detecciones (SPL / reglas) mapeadas a MITRE ATT&CK
-- 🔵 SIEM/XDR open source: **Wazuh**
+- 🔵 SIEM + SOAR open source: **Wazuh** y **Shuffle**, con respuesta automática
 - 🔴 Practicar técnicas ofensivas en laboratorio y convertirlas en detecciones (purple team)
 
 ---
