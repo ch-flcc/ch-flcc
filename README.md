@@ -30,7 +30,7 @@ Todos mis proyectos son laboratorios reproducibles y documentados: arquitectura,
 
 Defensa en capas para una plataforma web de gestión interna. **Cloudflare** frena lo masivo en el borde, **Wazuh** detecta lo que lo atraviesa (fuerza bruta lenta, login con credenciales robadas, enumeración, FIM, CVE) y **Shuffle** responde solo: bloquea la IP en Cloudflare por API y avisa por Telegram.
 
-- 12 reglas propias de Wazuh mapeadas a MITRE ATT&CK · workflow SOAR con lista de excepciones · tablero del SOC
+- 12 detecciones propias en Wazuh mapeadas a MITRE ATT&CK · workflow SOAR con lista de excepciones · tablero del SOC
 - Contención en **segundos**; el proceso por incidente baja de **118 a ~40 min (−66 %)**
 - Paneles del SOC sin exposición a internet: HTTPS interno con Let's Encrypt y Cloudflare Access para demos
 
